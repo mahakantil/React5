@@ -1,0 +1,78 @@
+.heroSection {
+  /* Replace 'path/to/your/image.jpg' with the actual path */
+  background: url('src/download (11).jpg') center center / cover no-repeat;
+  position: relative;
+  height: 100vh; /* Full viewport height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.heroSection__gradient {
+  /* Creates a dark overlay to make text more readable */
+  background: rgba(0, 0, 0, 0.4);
+  background-image: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.8) 0,
+    rgba(0, 0, 0, 0) 60%,
+    rgba(0, 0, 0, 0.8) 100%
+  );
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.heroSection__content {
+  z-index: 10;
+  max-width: 950px;
+  padding: 0 5%;
+}
+
+.heroSection__content > h1 {
+  font-size: 3.125rem; /* ~50px */
+  margin-bottom: 0.5rem;
+}
+
+.heroSection__content > h2 {
+  font-size: 1.625rem; /* ~26px */
+  font-weight: 400;
+  margin-bottom: 1.5rem;
+}
+
+.heroSection__content > p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.heroSection__input {
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.heroSection__input > input {
+  padding: 15px 10px;
+  width: 70%;
+  max-width: 500px;
+  border: none;
+  font-size: 16px;
+  color: #000;
+}
+
+.heroSection__getStartedBtn {
+  background-color: #E50914;
+  color: #fff;
+  font-size: 1.625rem; /* ~26px */
+  padding: 15px 30px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.heroSection__getStartedBtn:hover {
+  background-color: #f40612;
+}

@@ -1,0 +1,47 @@
+.header {
+  position: absolute; /* Position over the background */
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px; /* Padding on the sides */
+}
+
+.header__logo {
+  color: #E50914; /* Netflix Red */
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.header__nav {
+  display: flex;
+  align-items: center;
+}
+
+.header__language {
+  background-color: transparent;
+  color: #fff;
+  border: 1px solid #aaa;
+  padding: 7px 10px;
+  margin-right: 15px;
+  border-radius: 3px;
+}
+
+.header__signInBtn {
+  background-color: #E50914; /* Netflix Red */
+  color: #fff;
+  border: none;
+  padding: 7px 17px;
+  border-radius: 3px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.header__signInBtn:hover {
+  background-color: #f40612;
+}
