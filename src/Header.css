@@ -45,3 +45,73 @@
 .header__signInBtn:hover {
   background-color: #f40612;
 }
+/* General Layout */
+.faq-section {
+  background-color: #000; /* Black background */
+  color: #fff; /* White text */
+  padding: 70px 45px; /* Padding for the entire section */
+  border-top: 8px solid #222; /* The grey line separator above the footer */
+  text-align: center;
+}
+
+.faq-title {
+  font-size: 3rem;
+  margin-bottom: 40px;
+}
+
+/* Accordion Item Styling */
+.accordion-item {
+  width: 815px; /* Fixed width as seen in the video */
+  max-width: 100%;
+  margin: 10px auto;
+  background-color: #303030; /* Dark grey for the closed bar */
+}
+
+.accordion-header {
+  width: 100%;
+  background: none;
+  border: 0;
+  color: #fff;
+  padding: 24px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.625rem;
+  cursor: pointer;
+}
+
+.toggle-icon {
+  font-size: 2.5rem; /* Large + / - symbol */
+}
+
+.accordion-content {
+  background-color: #303030; /* Keep the same dark grey for the content */
+  padding: 30px;
+  margin-top: 1px; /* Separator line between header and content */
+  text-align: left;
+  font-size: 1.625rem;
+}
+
+/* CTA Section Styling (Optional, for completeness) */
+.cta-section {
+  margin-top: 50px;
+}
+.email-form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+.email-input {
+    padding: 15px 10px;
+    width: 400px;
+    /* Other input styles... */
+}
+.try-button {
+    background-color: #e50914; /* Netflix Red */
+    color: #fff;
+    padding: 15px 30px;
+    font-size: 1.5rem;
+    border: none;
+    cursor: pointer;
+}
