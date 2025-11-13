@@ -1,0 +1,69 @@
+/* src/SignupPage.css */
+
+.signupPage {
+  position: relative;
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff; /* White text for contrast */
+  text-align: center;
+}
+
+.signupPage__gradient {
+  /* Creates a dark overlay for text readability */
+  background: rgba(0, 0, 0, 0.6);
+  background-image: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.8) 0,
+    rgba(0, 0, 0, 0) 60%,
+    rgba(0, 0, 0, 0.8) 100%
+  );
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.signupPage__content {
+  z-index: 2; /* Ensure content is above the gradient */
+  padding: 20px;
+  max-width: 600px;
+  background-color: rgba(0, 0, 0, 0.7); /* Slightly darker box for content */
+  border-radius: 8px;
+}
+
+.signupPage__content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.signupPage__content p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.signupPage__nextButton {
+  background-color: #e50914; /* Netflix Red */
+  color: #fff;
+  border: none;
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  font-weight: bold;
+}
+
+.signupPage__nextButton:hover {
+  background-color: #f40612;
+}
+
+/* Optional: Add some padding/margin to AppContent components if they overlap */
+.app > .signupPage + .header { /* This might not be needed if header is within AppContent */
+    padding-top: 80px; /* Example if header is fixed */
+}

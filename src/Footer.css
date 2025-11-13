@@ -1,0 +1,64 @@
+/* src/Footer.css */
+.footer {
+  background-color: #000;
+  padding: 70px 45px;
+  border-top: 8px solid #222; /* Separator from the content above */
+}
+
+.footer__container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 4%;
+}
+
+.footer__container p {
+  color: #737373; /* Light gray text */
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.footer__links {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(100px, 1fr)); /* Four columns */
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.footer__column {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer__column a {
+  color: #737373;
+  text-decoration: none;
+  margin-bottom: 16px;
+  font-size: 13px;
+}
+
+.footer__column a:hover {
+  text-decoration: underline;
+}
+
+.footer__language {
+  background-color: transparent;
+  color: #737373;
+  border: 1px solid #737373;
+  padding: 12px 12px;
+  margin-top: 20px;
+  border-radius: 3px;
+  margin-bottom: 20px;
+}
+
+.footer__country {
+  color: #737373 !important; /* Ensure it stays gray */
+  font-size: 13px !important;
+  margin-bottom: 0 !important;
+}
+
+/* Basic responsiveness for smaller screens */
+@media (max-width: 768px) {
+  .footer__links {
+    grid-template-columns: repeat(2, 1fr); /* Two columns on smaller screens */
+  }
+}

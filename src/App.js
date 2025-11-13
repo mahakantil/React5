@@ -1,20 +1,23 @@
-// src/App.js (The correct path)
-
 import React from 'react';
 import './App.css'; 
+import { Routes, Route } from 'react-router-dom';
+import AppContent from './AppContent';
+import SignupPage from './SignupPage';
+import DetailsPage from './DetailsPage'; // <-- NEW IMPORT
 
-// FIX: Change paths to just './Header' and './HeroSection'
-import Header from './Header'; 
-import HeroSection from './HeroSection'; 
-import AccordionItem from './AccordionItem';
-import FAQsection from './FAQsection';
 function App() {
   return (
     <div className="app">
-      <Header />
-      <HeroSection />
-      <AccordionItem/>
-      <FAQsection/>
+      <Routes>
+        <Route path="/" element={<AppContent />} />
+        
+        {/* Step 1 of Signup */}
+        <Route path="/signup" element={<SignupPage />} /> 
+
+        {/* NEW: Step 2 of Signup */}
+        <Route path="/signup/details" element={<DetailsPage />} /> 
+
+      </Routes>
     </div>
   );
 }
