@@ -38,14 +38,8 @@ function FAQSection() {
         ))}
       </div>
 
-      {/* Final Call to Action Section (Email Input and Button) */}
-      <div className="cta-section">
-        <p>Ready to watch? Enter your email to create or restart your membership.</p>
-        <div className="email-form">
-          <input type="email" placeholder="Email address" className="email-input" />
-          <button className="try-button">TRY 30 DAYS FREE &gt;</button>
-        </div>
-      </div>
+      {/* The final CTA section (email input and button) has been completely removed. */}
+      
     </div>
   );
 }

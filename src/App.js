@@ -7,14 +7,14 @@ import './App.css';
 import Header from './Header'; 
 import HeroSection from './HeroSection'; 
 import AccordionItem from './AccordionItem';
-import FAQSection from './FAQection';
+import FAQsection from './FAQsection';
 function App() {
   return (
     <div className="app">
       <Header />
       <HeroSection />
       <AccordionItem/>
-      <FAQSection/>
+      <FAQsection/>
     </div>
   );
 }

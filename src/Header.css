@@ -115,3 +115,77 @@
     border: none;
     cursor: pointer;
 }
+/* Container for the entire section (black background, white text) */
+.content-section-container {
+  background-color: #000;
+  color: #fff;
+  padding: 70px 45px;
+  position: relative;
+}
+
+/* Flexbox for the two columns (text and media) */
+.section-content, 
+.section-content-reverse {
+  display: flex;
+  align-items: center; /* Vertical centering */
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Reverse the order for sections where media is on the left */
+.section-content-reverse {
+  flex-direction: row-reverse;
+}
+
+/* Text Column */
+.text-column {
+  flex-basis: 50%;
+  padding-right: 3rem; /* Spacing between text and image */
+  text-align: left;
+}
+.text-column .title {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+.text-column .subtitle {
+  font-size: 1.625rem;
+  font-weight: 400;
+}
+
+/* Media Column */
+.media-column {
+  flex-basis: 50%;
+  position: relative; /* Crucial for positioning the video/overlay */
+}
+
+/* --- TV Media Specific Styling --- */
+.tv-media-container {
+    position: relative;
+    width: 100%;
+}
+/* This aligns the video clip perfectly inside the TV image */
+.tv-video-clip {
+    position: absolute;
+    top: 20%;      /* Adjust these values to fit your specific TV image */
+    left: 13%;
+    width: 73%;
+    height: 73%;
+    z-index: 1;
+}
+.tv-frame-img {
+    width: 100%;
+    position: relative;
+    z-index: 2; /* Ensure the frame is on top of the video */
+}
+
+/* --- Section Separator (The grey line) --- */
+.section-separator {
+  height: 8px;
+  background-color: #222;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+/* Add similar styling for the .mobile-media-container if needed */
