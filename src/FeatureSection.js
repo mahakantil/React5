@@ -4,8 +4,8 @@ import './FeatureSection.css';
 
 // Placeholder Images (You need to replace these with actual paths)
 // For simplicity, let's assume we'll use a placeholder image from the public folder
-const TV_IMAGE = 'C:\Users\mycom\react5\reactapp\src\Netflix Web Design - Shashank Tyagi.jpg'; // Example: Add an image named 'tv.png' to your public folder
-const DOWNLOAD_IMAGE = 'C:\Users\User\react4\reactapp\src\netflix-background.jpg'; // Example: Add an image named 'mobile.jpg' to your public folder
+const TV_IMAGE = 'C:\Users\mycom\react5\reactapp\src\Humane (2024) Movie Poster HD.jpg'; // Example: Add an image named 'tv.png' to your public folder
+const DOWNLOAD_IMAGE = 'C:\Users\mycom\react5\reactapp\src\Humane (2024) Movie Poster HD.jpg'; // Example: Add an image named 'mobile.jpg' to your public folder
 
 function FeatureSection({ title, subtitle, imageUrl, isImageLeft }) {
   // If isImageLeft is true, the order is Image -> Text. Otherwise, Text -> Image.

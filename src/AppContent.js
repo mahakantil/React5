@@ -1,14 +1,12 @@
-// src/AppContent.js
-
 import React from 'react';
 import Header from './Header'; 
 import HeroSection from './HeroSection'; 
 import FeatureSection from './FeatureSection'; 
 import Footer from './Footer'; 
 
-import NetFlixBackground from './Tv Icon Contains Netflix Logo.jpg';
-import MobileImage from './background img.jpg';
-import WatchDevicesImage from './BG1.jpg';
+import NetFlixBackground from './10 New Netflix Shows to Start Watching In September.jpg';
+import MobileImage from './New German Netflix Movies and Series Coming in 2024 & Beyond.jpg';
+import WatchDevicesImage from './Elite (2024) Netflix Poster.jpg';
 
 const TV_IMAGE = NetFlixBackground;
 const MOBILE_IMAGE = MobileImage;       

@@ -4,6 +4,7 @@ import { Routes, Route } from 'react-router-dom';
 import AppContent from './AppContent';
 import SignupPage from './SignupPage';
 import DetailsPage from './DetailsPage'; // <-- NEW IMPORT
+import HomePage from './HomePage';
 
 function App() {
   return (
@@ -16,6 +17,8 @@ function App() {
 
         {/* NEW: Step 2 of Signup */}
         <Route path="/signup/details" element={<DetailsPage />} /> 
+
+        <Route path="/" element={<HomePage />} /> 
 
       </Routes>
     </div>
