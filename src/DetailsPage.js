@@ -1,7 +1,14 @@
+// src/DetailsPage.js
+
 import React, { useState } from 'react';
-import './DetailsPage.css'; // <-- NEW: Create this CSS file next
+// CRITICAL FIX: Import useNavigate from react-router-dom
+import { useNavigate } from 'react-router-dom'; 
+import './DetailsPage.css';
 
 function DetailsPage() {
+  // CRITICAL FIX: Initialize the navigation hook
+  const navigate = useNavigate(); 
+  
   const [formData, setFormData] = useState({
     name: '',
     age: '',
@@ -16,8 +23,9 @@ function DetailsPage() {
   const handleSubmit = (e) => {
     e.preventDefault();
     console.log('User Details Submitted:', formData);
-    alert('Details Submitted! (Next step would be billing or home page)');
-    // In a real app, you would submit data and then navigate to the next screen.
+    
+    // This navigation is now valid because 'navigate' is defined
+    navigate('/loading'); 
   };
 
   return (
