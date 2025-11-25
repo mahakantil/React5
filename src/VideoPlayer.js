@@ -1,9 +1,9 @@
 import React, { useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
-import VideoSource from './final video.mp4'; // <-- FIX: Use the new file name
+import VideoSource from './Netfff.mp4'; // <-- FIX: Use the new file name
 import './VideoPlayer.css'; 
 
-const VIDEO_DURATION_MS = 3500; // Still set to 3.5 seconds
+const VIDEO_DURATION_MS = 4500; // Still set to 3.5 seconds
 
 function VideoPlayer() {
   const navigate = useNavigate();
@@ -33,8 +33,7 @@ function VideoPlayer() {
         src={VideoSource} 
         className="videoPlayer__video"
         type="video/mp4"
-        muted 
-        autoPlay 
+          autoPlay 
         playsInline 
       />
     </div>

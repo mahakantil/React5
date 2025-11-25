@@ -11,8 +11,7 @@ import AppContent from './AppContent';
 import SignupPage from './SignupPage'; 
 import DetailsPage from './DetailsPage'; 
 import VideoPlayer from './VideoPlayer'; 
-import HomePage from './HomePage';  
-
+import HomePage from './HomePage';
 function App() {
   return (
     <div className="app">

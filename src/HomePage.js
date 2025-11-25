@@ -1,72 +1,43 @@
-import React from "react";
-import "./HomePage.css";
+// src/HomePage.js
 
-const posters = [
-  "src/download (12).jpg",
-  "https://i.imgur.com/zxgP5Ix.jpeg",
-  "https://i.imgur.com/8R7t7mo.jpeg",
-  "https://i.imgur.com/ZH7iLvF.jpeg",
-  "https://i.imgur.com/T2uYFhK.jpeg",
-  "https://i.imgur.com/r3d1C5i.jpeg",
-  "https://i.imgur.com/ZfZf8q2.jpeg",
-];
+import React from 'react';
+import Row from './Row'; 
+import Header from './Header'; 
+// ... existing imports for Top 10 images ...
+import baramulla from './Dil Bechara.jpg';
+import Ek_Chatur_Naar from './Hamari Adhuri Kahani new Poster.jpg'; 
+import Frankenstein from './Rockstar Movie Poster #3.jpg'; 
+import idli_kadai from './saiyaara movie theatre.jpg'; 
+import ChakDeIndia from './Search Results  Laila Majnu 2018.jpg'; 
 
-const Sidebar = () => (
-  <div className="sidebar">
-    <span className="logo">N</span>
-    <div className="side-icons">
-      <i className="icon">🔍</i>
-      <i className="icon active">🏠</i>
-      <i className="icon">📺</i>
-      <i className="icon">🎬</i>
-      <i className="icon">🔥</i>
-      <i className="icon">➕</i>
-      <i className="icon">⚙️</i>
-    </div>
-  </div>
-);
 
-const Hero = () => (
-  <div className="hero">
-    <div className="hero-content">
-      <h3 className="nseries">N SERIES</h3>
+function HomePage() {
+  // Data for the Top 10 list
+  const top10Data = [
+    { id: 401, title: "Dil Bechara", imgUrl: baramulla }, 
+    { id: 402, title: "Hamari Adhuri Kahani", imgUrl: Ek_Chatur_Naar },
+    { id: 403, title: "Rockstar", imgUrl: Frankenstein },
+    { id: 404, title: "Saiyaara", imgUrl: idli_kadai },
+    { id: 405, title: "Laila Majnu", imgUrl: ChakDeIndia }, 
+  ];
 
-      <h1 className="hero-title">MONEY <span className="red">HEIST</span></h1>
-      <h3 className="hero-part">PART 4</h3>
-
-      <div className="details">
-        <span className="imdb">IMDb ⭐ 8.8/10</span>
-        <span className="streams">2B+ Streams</span>
-      </div>
-
-      <div className="btns">
-        <button className="btn play">▶ Play</button>
-        <button className="btn trailer">Watch Trailer</button>
-      </div>
-    </div>
-  </div>
-);
-
-const Row = ({ title }) => (
-  <div className="row">
-    <h2>{title}</h2>
-    <div className="row-posters">
-      {posters.map((p, i) => (
-        <img key={i} src={p} className="poster" alt="" />
-      ))}
-    </div>
-  </div>
-);
-
-export default function HomePage() {
   return (
-    <div className="home-container">
-      <Sidebar />
-      <div className="content">
-        <Hero />
-        <Row title="New this week" />
-        <Row title="Trending Now" />
+    <div className="homeScreen" style={{ backgroundColor: '#141414', minHeight: '100vh', paddingTop: '70px' }}>
+      
+      <Header /> 
+      
+      {/* 1. Custom Top 10 Section */}
+      <div className="homeScreen__topSection">
+             
+        <Row 
+            title="Top 5 Movies in Netflix Today" 
+            movies={top10Data} 
+            isTop10={true} 
+        />
       </div>
+      
     </div>
   );
 }
+
+export default HomePage;
