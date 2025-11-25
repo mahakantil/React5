@@ -1,0 +1,94 @@
+/* src/Row.css */
+.row {
+  margin-left: 20px;
+  color: #fff;
+  padding-top: 20px;
+}
+
+.row h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+  font-weight: 500;
+  margin-left: 30px; /* Add margin to align with content */
+}
+
+/* --- Row Container Fixes: Ensures Horizontal Scrolling --- */
+.row__posters {
+  display: flex;
+  flex-direction: row; /* Ensure items flow horizontally */
+  overflow-x: scroll; /* CRITICAL: Enable horizontal scrolling */
+  overflow-y: hidden; 
+  padding: 20px 0 20px 0;
+  user-select: none; 
+  cursor: grab;
+  /* Add margin to allow for the number 1 to show correctly */
+  margin-left: 30px; 
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.row__posters::-webkit-scrollbar {
+  display: none;
+}
+
+/* --- Individual Poster Container --- */
+.row__posterContainer {
+  /* CRITICAL: Force the item to take only the space it needs, enabling horizontal scroll */
+  flex-shrink: 0; 
+  position: relative;
+  margin-right: 15px; 
+  transition: transform 0.4s;
+  
+  /* Align elements within the container for Top 10 */
+  display: flex;
+  align-items: flex-end; 
+}
+
+.row__posterContainer:hover {
+  transform: scale(1.05); /* Slight hover zoom effect */
+}
+
+/* --- General Poster Styling --- */
+.row__poster {
+  width: 250px; /* Standard poster width for title cards */
+  height: 150px; /* Standard poster height for title cards */
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+/* --- Top 10 Specific Styles --- */
+.row__posters--top10 {
+    /* Adjust padding for the large rank numbers */
+    padding-left: 0;
+    margin-left: 0;
+}
+
+.row__rankNumber {
+    /* Large, dark text styled like the rank numbers */
+    font-size: 150px;
+    font-weight: 800;
+    color: #333; 
+    line-height: 1; 
+    
+    /* CRITICAL: Negative margin to pull the number over the poster */
+    margin-right: -40px; 
+    z-index: 5;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.row__poster--top10 {
+    /* Adjust size for the portrait Top 10 posters */
+    height: 300px; 
+    width: 200px; 
+    object-fit: cover;
+}
+
+/* Title beneath the poster */
+.row__titleOverlay {
+    position: absolute;
+    bottom: -15px; /* Position below the poster */
+    left: 45px; /* Adjust left position due to rank number overlap */
+    color: #fff;
+    font-size: 14px;
+    white-space: nowrap; /* Prevent title from wrapping */
+    z-index: 10;
+}

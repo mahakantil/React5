@@ -1,6 +1,6 @@
 import React from 'react';
 import './Header.css'; // We'll create this file next
-
+import Row from './Row'; // This assumes Row.js uses 'export default Row;'
 function Header() {
   return (
     <div className="header">

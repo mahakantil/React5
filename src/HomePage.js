@@ -1,43 +1,40 @@
 // src/HomePage.js
 
 import React from 'react';
-import Row from './Row'; 
+import { Row } from './Row'; 
 import Header from './Header'; 
 // ... existing imports for Top 10 images ...
-import baramulla from './Dil Bechara.jpg';
-import Ek_Chatur_Naar from './Hamari Adhuri Kahani new Poster.jpg'; 
-import Frankenstein from './Rockstar Movie Poster #3.jpg'; 
-import idli_kadai from './saiyaara movie theatre.jpg'; 
-import ChakDeIndia from './Search Results  Laila Majnu 2018.jpg'; 
+import DilBechara from './DilBechara.jpg';
+import Kahani from './Kahani.jpg'; 
+import Rockstar from './Rockstar.jpg'; 
+import Saiyara from './Saiyara.jpg'; 
+import Lailamajnu from './Lailamajnu.jpg'; 
 
 
 function HomePage() {
-  // Data for the Top 10 list
-  const top10Data = [
-    { id: 401, title: "Dil Bechara", imgUrl: baramulla }, 
-    { id: 402, title: "Hamari Adhuri Kahani", imgUrl: Ek_Chatur_Naar },
-    { id: 403, title: "Rockstar", imgUrl: Frankenstein },
-    { id: 404, title: "Saiyaara", imgUrl: idli_kadai },
-    { id: 405, title: "Laila Majnu", imgUrl: ChakDeIndia }, 
-  ];
+  // Data for the Top 10 list
+  const top10Data = [
+    { id: 401, title: "Dil Bechara", imgUrl: DilBechara }, 
+    { id: 402, title: "Hamari Adhuri Kahani", imgUrl: Kahani },
+    { id: 403, title: "Rockstar", imgUrl: Rockstar },
+    { id: 404, title: "Saiyaara", imgUrl: Saiyara },
+    { id: 405, title: "Laila Majnu", imgUrl: Lailamajnu }, 
+  ];
 
-  return (
-    <div className="homeScreen" style={{ backgroundColor: '#141414', minHeight: '100vh', paddingTop: '70px' }}>
-      
-      <Header /> 
-      
-      {/* 1. Custom Top 10 Section */}
-      <div className="homeScreen__topSection">
-             
-        <Row 
-            title="Top 5 Movies in Netflix Today" 
-            movies={top10Data} 
-            isTop10={true} 
-        />
-      </div>
-      
-    </div>
-  );
+  return (
+    <div className="homeScreen" style={{ backgroundColor: '#141414', minHeight: '100vh' }}>
+      
+      <Header /> 
+      <div className="homeScreen__topSection" style={{ marginTop: '-50', position: 'relative', zIndex: 5 }}>
+             
+        <Row 
+            title="Top 5 Movies in Netflix Today" 
+            movies={top10Data} 
+            isTop10={true} 
+        />
+      </div>
+    </div>
+  );
 }
 
 export default HomePage;
