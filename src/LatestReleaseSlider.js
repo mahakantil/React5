@@ -7,9 +7,9 @@ import { Navigation, Autoplay } from 'swiper/modules';
 import './LatestReleaseSlider.css';
 
 // 1. IMPORT YOUR NEW IMAGE HERE
-import deewaneImg from './deewane.jpg';
-import pushpaImg from './Pushpa.jpg'; 
-import SquidIMg from './Squid.jpeg';
+import deewaneImg from './Saiyaraa.jpg';
+import pushpaImg from './Bhedia.jpg'; 
+import SquidIMg from './Squid Game.jpg';
 const LatestReleaseSlider = () => {
   
   const releases = [
