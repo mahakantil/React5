@@ -1,7 +1,7 @@
 // src/HomePage.js
 
 import React from 'react';
-import { Row } from './Row'; 
+import Row from './Row';
 import Header from './Header'; 
 // ... existing imports for Top 10 images ...
 import DilBechara from './DilBechara.jpg';
@@ -9,6 +9,7 @@ import Kahani from './Kahani.jpg';
 import Rockstar from './Rockstar.jpg'; 
 import Saiyara from './Saiyara.jpg'; 
 import Lailamajnu from './Lailamajnu.jpg'; 
+import LatestReleaseSlider from './LatestReleaseSlider';
 
 
 function HomePage() {
@@ -25,6 +26,7 @@ function HomePage() {
     <div className="homeScreen" style={{ backgroundColor: '#141414', minHeight: '100vh' }}>
       
       <Header /> 
+<LatestReleaseSlider/>
       <div className="homeScreen__topSection" style={{ marginTop: '-50', position: 'relative', zIndex: 5 }}>
              
         <Row 
