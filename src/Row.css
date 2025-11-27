@@ -70,7 +70,7 @@
     line-height: 1; 
     
     /* CRITICAL: Negative margin to pull the number over the poster */
-    margin-right: -40px; 
+    margin-right: -50px; 
     z-index: 5;
     text-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
 }
